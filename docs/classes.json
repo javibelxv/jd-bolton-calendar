@@ -1151,14 +1151,14 @@
   "room": "Studio",
   "stamp": "20261122T070951Z"
  },
- "ba3b59c35b8849f7f65d@jd-bolton-classes": {
+ "19fc1cb5c3c20ad86f7b@jd-bolton-classes": {
   "date": "2026-11-30",
-  "time": "06:15",
+  "time": "06:30",
   "name": "Spin",
   "minutes": 45,
-  "instructor": "Sam Bradley",
+  "instructor": "Emily Aldis",
   "room": "Spin Studio",
-  "stamp": "20261124T000732Z"
+  "stamp": "20261129T204421Z"
  },
  "86e8a30a6ce8dc80f2a8@jd-bolton-classes": {
   "date": "2026-11-30",
@@ -1256,15 +1256,6 @@
   "name": "Les Mills BODYCOMBAT",
   "minutes": 50,
   "instructor": "Michelle Sullivan",
-  "room": "Studio",
-  "stamp": "20261125T085458Z"
- },
- "c1f39d91b426719c0a58@jd-bolton-classes": {
-  "date": "2026-12-01",
-  "time": "19:05",
-  "name": "Yoga",
-  "minutes": 45,
-  "instructor": "Nigel Beard",
   "room": "Studio",
   "stamp": "20261125T085458Z"
  },

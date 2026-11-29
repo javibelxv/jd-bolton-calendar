@@ -1930,14 +1930,14 @@ CATEGORIES:Gym class
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ba3b59c35b8849f7f65d@jd-bolton-classes
-DTSTAMP:20261124T000732Z
-LAST-MODIFIED:20261124T000732Z
-DTSTART:20261130T061500Z
-DTEND:20261130T070000Z
+UID:19fc1cb5c3c20ad86f7b@jd-bolton-classes
+DTSTAMP:20261129T204421Z
+LAST-MODIFIED:20261129T204421Z
+DTSTART:20261130T063000Z
+DTEND:20261130T071500Z
 SUMMARY:Spin
 LOCATION:JD Gyms Bolton – Spin Studio
-DESCRIPTION:Spin (45 min)\nInstructor: Sam Bradley\nRoom: Spin Studio\nNo b
+DESCRIPTION:Spin (45 min)\nInstructor: Emily Aldis\nRoom: Spin Studio\nNo b
  ooking needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bo
  lton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
 URL:https://www.jdgyms.co.uk/gym/bolton/
@@ -2105,21 +2105,6 @@ LOCATION:JD Gyms Bolton – Studio
 DESCRIPTION:Les Mills BODYCOMBAT (50 min)\nInstructor: Michelle Sullivan\nR
  oom: Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, M
  anchester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c1f39d91b426719c0a58@jd-bolton-classes
-DTSTAMP:20261125T085458Z
-LAST-MODIFIED:20261125T085458Z
-DTSTART:20261201T190500Z
-DTEND:20261201T195000Z
-SUMMARY:Yoga
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:Yoga (45 min)\nInstructor: Nigel Beard\nRoom: Studio\nNo bookin
- g needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton 
- BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
 URL:https://www.jdgyms.co.uk/gym/bolton/
 CATEGORIES:Gym class
 TRANSP:TRANSPARENT
