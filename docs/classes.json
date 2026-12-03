@@ -1,76 +1,4 @@
 {
- "178c39ca2550abd73f08@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "06:00",
-  "name": "HIIT Step",
-  "minutes": 30,
-  "instructor": "Sam Bradley",
-  "room": "Studio",
-  "stamp": "20261029T060502Z"
- },
- "464674e5f64c5c805401@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "06:30",
-  "name": "Tone",
-  "minutes": 30,
-  "instructor": "Sam Bradley",
-  "room": "Studio",
-  "stamp": "20261029T060502Z"
- },
- "0e1e8553bc360da1c700@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "07:20",
-  "name": "JD BURN: ATHLETIC",
-  "minutes": 45,
-  "instructor": "Fitness Coach Bolton",
-  "room": "Studio",
-  "stamp": "20261029T060502Z"
- },
- "2c25e309713a173126b9@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "09:30",
-  "name": "Les Mills BODYCOMBAT",
-  "minutes": 45,
-  "instructor": "Nazmin Patel",
-  "room": "Studio",
-  "stamp": "20261029T060502Z"
- },
- "3a2f0881eb718c413b2f@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "17:00",
-  "name": "Abs",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Studio",
-  "stamp": "20261029T060502Z"
- },
- "6788f8f4adc6f512e2b9@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "17:30",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261029T060502Z"
- },
- "ee63b2163ede97fd9106@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "18:00",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261029T060502Z"
- },
- "b22f77dd8293776fca2d@jd-bolton-classes": {
-  "date": "2026-11-04",
-  "time": "18:30",
-  "name": "Bootcamp",
-  "minutes": 45,
-  "instructor": "Vicky",
-  "room": "Studio",
-  "stamp": "20261104T064455Z"
- },
  "fd09b6215538db8c6cd5@jd-bolton-classes": {
   "date": "2026-11-05",
   "time": "06:30",
@@ -1420,5 +1348,77 @@
   "instructor": "Michelle Sullivan",
   "room": "Studio",
   "stamp": "20261202T031148Z"
+ },
+ "9011e981e94fcb761340@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "06:00",
+  "name": "HIIT Step",
+  "minutes": 30,
+  "instructor": "Sam Bradley",
+  "room": "Studio",
+  "stamp": "20261203T075600Z"
+ },
+ "0a1daa3ea32b03127970@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "06:30",
+  "name": "Tone",
+  "minutes": 30,
+  "instructor": "Sam Bradley",
+  "room": "Studio",
+  "stamp": "20261203T075600Z"
+ },
+ "d1b043c13119d3209f54@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "07:20",
+  "name": "JD BURN: ATHLETIC",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261203T075600Z"
+ },
+ "53605a7504376767aeb3@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "09:30",
+  "name": "Les Mills BODYCOMBAT",
+  "minutes": 45,
+  "instructor": "Nazmin Patel",
+  "room": "Studio",
+  "stamp": "20261203T075600Z"
+ },
+ "bd7e1eb7293f8e5eff5a@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "17:00",
+  "name": "Abs",
+  "minutes": 30,
+  "instructor": "Vicky",
+  "room": "Studio",
+  "stamp": "20261203T075600Z"
+ },
+ "b3327b0caac5acd56a91@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "17:30",
+  "name": "Bootcamp",
+  "minutes": 45,
+  "instructor": "Vicky",
+  "room": "Studio",
+  "stamp": "20261203T075600Z"
+ },
+ "8f965fb699f5a50ccf58@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "18:15",
+  "name": "Spin",
+  "minutes": 30,
+  "instructor": "Vicky",
+  "room": "Spin Studio",
+  "stamp": "20261203T075600Z"
+ },
+ "466d052921ce207aa4fc@jd-bolton-classes": {
+  "date": "2026-12-09",
+  "time": "18:45",
+  "name": "Spin",
+  "minutes": 30,
+  "instructor": "Vicky",
+  "room": "Spin Studio",
+  "stamp": "20261203T075600Z"
  }
 }
