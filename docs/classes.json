@@ -1,31 +1,4 @@
 {
- "9256f26787eb1854b445@jd-bolton-classes": {
-  "date": "2026-11-07",
-  "time": "08:00",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261101T062918Z"
- },
- "c4c778fdddd976292d35@jd-bolton-classes": {
-  "date": "2026-11-07",
-  "time": "08:30",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261101T062918Z"
- },
- "92f22011574adbb51a46@jd-bolton-classes": {
-  "date": "2026-11-07",
-  "time": "09:00",
-  "name": "Bootcamp",
-  "minutes": 45,
-  "instructor": "Vicky",
-  "room": "Studio",
-  "stamp": "20261101T062918Z"
- },
  "0b880884e9a9b1dbc5a6@jd-bolton-classes": {
   "date": "2026-11-09",
   "time": "06:15",
@@ -1447,5 +1420,32 @@
   "instructor": "Fitness Coach Bolton",
   "room": "Studio",
   "stamp": "20261205T080807Z"
+ },
+ "7848c6a79a6288b1c9e5@jd-bolton-classes": {
+  "date": "2026-12-12",
+  "time": "08:00",
+  "name": "Spin",
+  "minutes": 30,
+  "instructor": "Vicky",
+  "room": "Spin Studio",
+  "stamp": "20261206T075330Z"
+ },
+ "d0d7cc58c8e4f462fc0e@jd-bolton-classes": {
+  "date": "2026-12-12",
+  "time": "08:30",
+  "name": "Spin",
+  "minutes": 30,
+  "instructor": "Vicky",
+  "room": "Spin Studio",
+  "stamp": "20261206T075330Z"
+ },
+ "a6609c47a953813a3095@jd-bolton-classes": {
+  "date": "2026-12-12",
+  "time": "09:00",
+  "name": "Bootcamp",
+  "minutes": 45,
+  "instructor": "Vicky",
+  "room": "Studio",
+  "stamp": "20261206T075330Z"
  }
 }
