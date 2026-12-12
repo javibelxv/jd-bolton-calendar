@@ -1,31 +1,4 @@
 {
- "e39d1936961cec4c90b3@jd-bolton-classes": {
-  "date": "2026-11-13",
-  "time": "06:15",
-  "name": "Les Mills BODYPUMP",
-  "minutes": 45,
-  "instructor": "Sam Bradley",
-  "room": "Studio",
-  "stamp": "20261107T061728Z"
- },
- "cccd5b685f4fdeba1efc@jd-bolton-classes": {
-  "date": "2026-11-13",
-  "time": "07:05",
-  "name": "JD BURN: HIIT",
-  "minutes": 45,
-  "instructor": "Fitness Coach Bolton",
-  "room": "Studio",
-  "stamp": "20261107T061728Z"
- },
- "141e6160b3f9c644c344@jd-bolton-classes": {
-  "date": "2026-11-13",
-  "time": "17:00",
-  "name": "JD BURN: STRENGTH",
-  "minutes": 45,
-  "instructor": "Fitness Coach Bolton",
-  "room": "Studio",
-  "stamp": "20261107T061728Z"
- },
  "65cdad726c730b4da491@jd-bolton-classes": {
   "date": "2026-11-14",
   "time": "08:00",
@@ -1178,33 +1151,6 @@
   "room": "Studio",
   "stamp": "20261205T080807Z"
  },
- "7848c6a79a6288b1c9e5@jd-bolton-classes": {
-  "date": "2026-12-12",
-  "time": "08:00",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261206T075330Z"
- },
- "d0d7cc58c8e4f462fc0e@jd-bolton-classes": {
-  "date": "2026-12-12",
-  "time": "08:30",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261206T075330Z"
- },
- "a6609c47a953813a3095@jd-bolton-classes": {
-  "date": "2026-12-12",
-  "time": "09:00",
-  "name": "Bootcamp",
-  "minutes": 45,
-  "instructor": "Vicky",
-  "room": "Studio",
-  "stamp": "20261206T075330Z"
- },
  "a9e465c7e36703693348@jd-bolton-classes": {
   "date": "2026-12-14",
   "time": "06:15",
@@ -1456,5 +1402,32 @@
   "instructor": "Fitness Coach Bolton",
   "room": "Studio",
   "stamp": "20261211T152830Z"
+ },
+ "e7c80e133263d1f545b9@jd-bolton-classes": {
+  "date": "2026-12-18",
+  "time": "06:15",
+  "name": "Les Mills BODYPUMP",
+  "minutes": 45,
+  "instructor": "Sam Bradley",
+  "room": "Studio",
+  "stamp": "20261212T094837Z"
+ },
+ "8b3e5bfa960cc173ec2a@jd-bolton-classes": {
+  "date": "2026-12-18",
+  "time": "07:05",
+  "name": "JD BURN: HIIT",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261212T094837Z"
+ },
+ "ce10c5fcab1fb2596560@jd-bolton-classes": {
+  "date": "2026-12-18",
+  "time": "17:00",
+  "name": "JD BURN: STRENGTH",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261212T094837Z"
  }
 }
