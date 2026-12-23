@@ -1,58 +1,4 @@
 {
- "a8e5fd174f35677587f4@jd-bolton-classes": {
-  "date": "2026-11-24",
-  "time": "06:15",
-  "name": "Bootcamp",
-  "minutes": 45,
-  "instructor": "Sam Bradley",
-  "room": "Studio",
-  "stamp": "20261118T074511Z"
- },
- "92f51d07ce349e362a9a@jd-bolton-classes": {
-  "date": "2026-11-24",
-  "time": "09:30",
-  "name": "Les Mills BODYCOMBAT",
-  "minutes": 45,
-  "instructor": "Nikita Rosser",
-  "room": "Studio",
-  "stamp": "20261118T074511Z"
- },
- "396469c87bfb4e91cc4d@jd-bolton-classes": {
-  "date": "2026-11-24",
-  "time": "10:20",
-  "name": "Les Mills BODYPUMP",
-  "minutes": 45,
-  "instructor": "Nikita Rosser",
-  "room": "Studio",
-  "stamp": "20261118T074511Z"
- },
- "b7ed994ff03d922c2fee@jd-bolton-classes": {
-  "date": "2026-11-24",
-  "time": "17:15",
-  "name": "Les Mills BODYPUMP",
-  "minutes": 45,
-  "instructor": "Michelle Sullivan",
-  "room": "Studio",
-  "stamp": "20261118T074511Z"
- },
- "26478df52badc2d18049@jd-bolton-classes": {
-  "date": "2026-11-24",
-  "time": "18:05",
-  "name": "Les Mills BODYCOMBAT",
-  "minutes": 50,
-  "instructor": "Michelle Sullivan",
-  "room": "Studio",
-  "stamp": "20261118T074511Z"
- },
- "8b9b1b56882549c0af36@jd-bolton-classes": {
-  "date": "2026-11-24",
-  "time": "19:05",
-  "name": "Yoga",
-  "minutes": 45,
-  "instructor": "Nigel Beard",
-  "room": "Studio",
-  "stamp": "20261118T074511Z"
- },
  "1884dfd9ebfde2ef8585@jd-bolton-classes": {
   "date": "2026-11-25",
   "time": "06:00",
@@ -1294,5 +1240,23 @@
   "instructor": "Fitness Coach Bolton",
   "room": "Studio",
   "stamp": "20261222T005223Z"
+ },
+ "59a744763547669a6f43@jd-bolton-classes": {
+  "date": "2026-12-29",
+  "time": "07:05",
+  "name": "JD BURN: HIIT",
+  "minutes": 30,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261223T061956Z"
+ },
+ "e3c81f8e329ad2ac9b86@jd-bolton-classes": {
+  "date": "2026-12-29",
+  "time": "19:00",
+  "name": "JD BURN: ATHLETIC",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261223T061956Z"
  }
 }
