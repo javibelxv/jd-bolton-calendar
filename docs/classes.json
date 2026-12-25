@@ -1,49 +1,4 @@
 {
- "2bb4aaa397cc0037fd8d@jd-bolton-classes": {
-  "date": "2026-11-26",
-  "time": "06:30",
-  "name": "JD BURN: STRENGTH",
-  "minutes": 45,
-  "instructor": "Fitness Coach Bolton",
-  "room": "Studio",
-  "stamp": "20261120T073257Z"
- },
- "0c51a9828797a8b6e7df@jd-bolton-classes": {
-  "date": "2026-11-26",
-  "time": "09:30",
-  "name": "Les Mills BODYCOMBAT",
-  "minutes": 45,
-  "instructor": "Nikita Rosser",
-  "room": "Studio",
-  "stamp": "20261120T073257Z"
- },
- "705011cad22902f9e1e1@jd-bolton-classes": {
-  "date": "2026-11-26",
-  "time": "10:20",
-  "name": "Les Mills BODYPUMP",
-  "minutes": 45,
-  "instructor": "Nikita Rosser",
-  "room": "Studio",
-  "stamp": "20261120T073257Z"
- },
- "4d02a0f10798b821455f@jd-bolton-classes": {
-  "date": "2026-11-26",
-  "time": "17:30",
-  "name": "Les Mills BODYPUMP",
-  "minutes": 45,
-  "instructor": "Michelle Sullivan",
-  "room": "Studio",
-  "stamp": "20261120T073257Z"
- },
- "73cdcd3f539cb5bad882@jd-bolton-classes": {
-  "date": "2026-11-26",
-  "time": "18:20",
-  "name": "Les Mills BODYCOMBAT",
-  "minutes": 45,
-  "instructor": "Michelle Sullivan",
-  "room": "Studio",
-  "stamp": "20261120T073257Z"
- },
  "e30e6a2cb0ffbcf05c6a@jd-bolton-classes": {
   "date": "2026-11-27",
   "time": "06:15",
@@ -1222,5 +1177,23 @@
   "instructor": "Vicky",
   "room": "Spin Studio",
   "stamp": "20261224T062853Z"
+ },
+ "2783ba4bfaea415f953c@jd-bolton-classes": {
+  "date": "2026-12-31",
+  "time": "06:30",
+  "name": "JD BURN: STRENGTH",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261225T063548Z"
+ },
+ "5d00b8af9b2705aa4bba@jd-bolton-classes": {
+  "date": "2026-12-31",
+  "time": "19:10",
+  "name": "JD BURN: HIIT",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261225T063548Z"
  }
 }
