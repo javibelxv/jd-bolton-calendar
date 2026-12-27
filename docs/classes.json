@@ -1,31 +1,4 @@
 {
- "66b1c9f55042d9b0baf4@jd-bolton-classes": {
-  "date": "2026-11-28",
-  "time": "08:00",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261122T070951Z"
- },
- "7cd63139837344b06f12@jd-bolton-classes": {
-  "date": "2026-11-28",
-  "time": "08:30",
-  "name": "Spin",
-  "minutes": 30,
-  "instructor": "Vicky",
-  "room": "Spin Studio",
-  "stamp": "20261122T070951Z"
- },
- "5e54a8f8085fe0645ce6@jd-bolton-classes": {
-  "date": "2026-11-28",
-  "time": "09:00",
-  "name": "Bootcamp",
-  "minutes": 45,
-  "instructor": "Vicky",
-  "room": "Studio",
-  "stamp": "20261122T070951Z"
- },
  "19fc1cb5c3c20ad86f7b@jd-bolton-classes": {
   "date": "2026-11-30",
   "time": "06:30",
