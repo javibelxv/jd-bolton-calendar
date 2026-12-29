@@ -1,67 +1,4 @@
 {
- "19fc1cb5c3c20ad86f7b@jd-bolton-classes": {
-  "date": "2026-11-30",
-  "time": "06:30",
-  "name": "Spin",
-  "minutes": 45,
-  "instructor": "Emily Aldis",
-  "room": "Spin Studio",
-  "stamp": "20261129T204421Z"
- },
- "86e8a30a6ce8dc80f2a8@jd-bolton-classes": {
-  "date": "2026-11-30",
-  "time": "06:30",
-  "name": "JD BURN: ATHLETIC",
-  "minutes": 45,
-  "instructor": "Fitness Coach Bolton",
-  "room": "Studio",
-  "stamp": "20261124T000732Z"
- },
- "642eb912f3634b82d8fd@jd-bolton-classes": {
-  "date": "2026-11-30",
-  "time": "09:30",
-  "name": "Les Mills BODYPUMP",
-  "minutes": 45,
-  "instructor": "Nikita Rosser",
-  "room": "Studio",
-  "stamp": "20261124T000732Z"
- },
- "a91e6b014a9e1dccf41e@jd-bolton-classes": {
-  "date": "2026-11-30",
-  "time": "10:20",
-  "name": "Les Mills BODYCOMBAT",
-  "minutes": 45,
-  "instructor": "Nikita Rosser",
-  "room": "Studio",
-  "stamp": "20261124T000732Z"
- },
- "09bf49623f675ddb410e@jd-bolton-classes": {
-  "date": "2026-11-30",
-  "time": "17:15",
-  "name": "Tone",
-  "minutes": 45,
-  "instructor": "Sam Bradley",
-  "room": "Studio",
-  "stamp": "20261124T000732Z"
- },
- "d91d1b0e3e0f41794f1b@jd-bolton-classes": {
-  "date": "2026-11-30",
-  "time": "18:10",
-  "name": "Circuits",
-  "minutes": 45,
-  "instructor": "Sam Bradley",
-  "room": "Studio",
-  "stamp": "20261124T000732Z"
- },
- "1f3bf4791dae1162e943@jd-bolton-classes": {
-  "date": "2026-11-30",
-  "time": "18:55",
-  "name": "JD BURN: STRENGTH",
-  "minutes": 45,
-  "instructor": "Fitness Coach Bolton",
-  "room": "Studio",
-  "stamp": "20261124T000732Z"
- },
  "3a2118cca5a51add3606@jd-bolton-classes": {
   "date": "2026-12-01",
   "time": "06:15",
@@ -1159,5 +1096,68 @@
   "instructor": "Fitness Coach Bolton",
   "room": "Studio",
   "stamp": "20261226T062010Z"
+ },
+ "9a1797a4d93be3613fd3@jd-bolton-classes": {
+  "date": "2027-01-04",
+  "time": "06:15",
+  "name": "Spin",
+  "minutes": 45,
+  "instructor": "Sam Bradley",
+  "room": "Spin Studio",
+  "stamp": "20261229T072927Z"
+ },
+ "297f485f4e3fca520e99@jd-bolton-classes": {
+  "date": "2027-01-04",
+  "time": "06:30",
+  "name": "JD BURN: ATHLETIC",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261229T072927Z"
+ },
+ "1c940a4ceb7b2ea96450@jd-bolton-classes": {
+  "date": "2027-01-04",
+  "time": "09:30",
+  "name": "Les Mills BODYPUMP",
+  "minutes": 45,
+  "instructor": "Nikita Rosser",
+  "room": "Studio",
+  "stamp": "20261229T072927Z"
+ },
+ "058556106a43fe9385ea@jd-bolton-classes": {
+  "date": "2027-01-04",
+  "time": "10:20",
+  "name": "Les Mills BODYCOMBAT",
+  "minutes": 45,
+  "instructor": "Nikita Rosser",
+  "room": "Studio",
+  "stamp": "20261229T072927Z"
+ },
+ "5a55bda839118508f297@jd-bolton-classes": {
+  "date": "2027-01-04",
+  "time": "17:15",
+  "name": "Tone",
+  "minutes": 45,
+  "instructor": "Sam Bradley",
+  "room": "Studio",
+  "stamp": "20261229T072927Z"
+ },
+ "d286224477bf81ff6d07@jd-bolton-classes": {
+  "date": "2027-01-04",
+  "time": "18:10",
+  "name": "Circuits",
+  "minutes": 45,
+  "instructor": "Sam Bradley",
+  "room": "Studio",
+  "stamp": "20261229T072927Z"
+ },
+ "7ab6c6ca893078c633b1@jd-bolton-classes": {
+  "date": "2027-01-04",
+  "time": "18:55",
+  "name": "JD BURN: STRENGTH",
+  "minutes": 45,
+  "instructor": "Fitness Coach Bolton",
+  "room": "Studio",
+  "stamp": "20261229T072927Z"
  }
 }
