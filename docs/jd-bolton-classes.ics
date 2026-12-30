@@ -1705,66 +1705,6 @@ CATEGORIES:Gym class
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2783ba4bfaea415f953c@jd-bolton-classes
-DTSTAMP:20261225T063548Z
-LAST-MODIFIED:20261225T063548Z
-DTSTART:20261231T063000Z
-DTEND:20261231T071500Z
-SUMMARY:JD BURN: STRENGTH
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:JD BURN: STRENGTH (45 min)\nInstructor: Fitness Coach Bolton\nR
- oom: Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, M
- anchester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5d00b8af9b2705aa4bba@jd-bolton-classes
-DTSTAMP:20261225T063548Z
-LAST-MODIFIED:20261225T063548Z
-DTSTART:20261231T191000Z
-DTEND:20261231T195500Z
-SUMMARY:JD BURN: HIIT
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:JD BURN: HIIT (45 min)\nInstructor: Fitness Coach Bolton\nRoom:
-  Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, Manch
- ester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c8e9f855bb1620a78cf5@jd-bolton-classes
-DTSTAMP:20261226T062010Z
-LAST-MODIFIED:20261226T062010Z
-DTSTART:20270101T070500Z
-DTEND:20270101T075000Z
-SUMMARY:JD BURN: HIIT
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:JD BURN: HIIT (45 min)\nInstructor: Fitness Coach Bolton\nRoom:
-  Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, Manch
- ester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d7c8171a7774f5878c19@jd-bolton-classes
-DTSTAMP:20261226T062010Z
-LAST-MODIFIED:20261226T062010Z
-DTSTART:20270101T170000Z
-DTEND:20270101T174500Z
-SUMMARY:JD BURN: STRENGTH
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:JD BURN: STRENGTH (45 min)\nInstructor: Fitness Coach Bolton\nR
- oom: Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, M
- anchester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:9a1797a4d93be3613fd3@jd-bolton-classes
 DTSTAMP:20261229T072927Z
 LAST-MODIFIED:20261229T072927Z
