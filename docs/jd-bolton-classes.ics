@@ -10,126 +10,6 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:8f5ea2841a2505a6e723@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T060000Z
-DTEND:20261202T063000Z
-SUMMARY:HIIT Step
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:HIIT Step (30 min)\nInstructor: Sam Bradley\nRoom: Studio\nNo b
- ooking needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bo
- lton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:87e35366244eaab2c02d@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T063000Z
-DTEND:20261202T070000Z
-SUMMARY:Tone
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:Tone (30 min)\nInstructor: Sam Bradley\nRoom: Studio\nNo bookin
- g needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton 
- BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e2dc6807527a09aa61ed@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T072000Z
-DTEND:20261202T080500Z
-SUMMARY:JD BURN: ATHLETIC
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:JD BURN: ATHLETIC (45 min)\nInstructor: Fitness Coach Bolton\nR
- oom: Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, M
- anchester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dc79f55e34805889e531@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T093000Z
-DTEND:20261202T101500Z
-SUMMARY:Les Mills BODYCOMBAT
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:Les Mills BODYCOMBAT (45 min)\nInstructor: Nazmin Patel\nRoom: 
- Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, Manche
- ster Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5016637e83ed31902eb1@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T170000Z
-DTEND:20261202T173000Z
-SUMMARY:Abs
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:Abs (30 min)\nInstructor: Vicky\nRoom: Studio\nNo booking neede
- d - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton BL2 1HA
- \nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5dc0d3fa3a386b94c96b@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T173000Z
-DTEND:20261202T181500Z
-SUMMARY:Bootcamp
-LOCATION:JD Gyms Bolton – Studio
-DESCRIPTION:Bootcamp (45 min)\nInstructor: Vicky\nRoom: Studio\nNo booking 
- needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton BL
- 2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:34f074f2c00e88355a62@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T181500Z
-DTEND:20261202T184500Z
-SUMMARY:Spin
-LOCATION:JD Gyms Bolton – Spin Studio
-DESCRIPTION:Spin (30 min)\nInstructor: Vicky\nRoom: Spin Studio\nNo booking
-  needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton B
- L2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:78e807b68a63ea9bf946@jd-bolton-classes
-DTSTAMP:20261126T084035Z
-LAST-MODIFIED:20261126T084035Z
-DTSTART:20261202T184500Z
-DTEND:20261202T191500Z
-SUMMARY:Spin
-LOCATION:JD Gyms Bolton – Spin Studio
-DESCRIPTION:Spin (30 min)\nInstructor: Vicky\nRoom: Spin Studio\nNo booking
-  needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton B
- L2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
-URL:https://www.jdgyms.co.uk/gym/bolton/
-CATEGORIES:Gym class
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:1d7d6bc9eae906cbe5b5@jd-bolton-classes
 DTSTAMP:20261127T085115Z
 LAST-MODIFIED:20261127T085115Z
@@ -1910,6 +1790,126 @@ LOCATION:JD Gyms Bolton – Studio
 DESCRIPTION:JD BURN: ATHLETIC (45 min)\nInstructor: Fitness Coach Bolton\nR
  oom: Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, M
  anchester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0835a2b6a065f75891e5@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T060000Z
+DTEND:20270106T063000Z
+SUMMARY:HIIT Step
+LOCATION:JD Gyms Bolton – Studio
+DESCRIPTION:HIIT Step (30 min)\nInstructor: Sam Bradley\nRoom: Studio\nNo b
+ ooking needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bo
+ lton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3bfa1ed6b39066b0439@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T063000Z
+DTEND:20270106T070000Z
+SUMMARY:Tone
+LOCATION:JD Gyms Bolton – Studio
+DESCRIPTION:Tone (30 min)\nInstructor: Sam Bradley\nRoom: Studio\nNo bookin
+ g needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton 
+ BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:180cbafc89c4c4e58580@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T072000Z
+DTEND:20270106T080500Z
+SUMMARY:JD BURN: ATHLETIC
+LOCATION:JD Gyms Bolton – Studio
+DESCRIPTION:JD BURN: ATHLETIC (45 min)\nInstructor: Fitness Coach Bolton\nR
+ oom: Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, M
+ anchester Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:092ac03666de6c682441@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T093000Z
+DTEND:20270106T101500Z
+SUMMARY:Les Mills BODYCOMBAT
+LOCATION:JD Gyms Bolton – Studio
+DESCRIPTION:Les Mills BODYCOMBAT (45 min)\nInstructor: Nazmin Patel\nRoom: 
+ Studio\nNo booking needed - just turn up.\nUnit 1\, Morston Point\, Manche
+ ster Rd\, Bolton BL2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:552c730449752cfd7bb4@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T170000Z
+DTEND:20270106T173000Z
+SUMMARY:Abs
+LOCATION:JD Gyms Bolton – Studio
+DESCRIPTION:Abs (30 min)\nInstructor: Vicky\nRoom: Studio\nNo booking neede
+ d - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton BL2 1HA
+ \nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b077a22db6c9875bb68d@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T173000Z
+DTEND:20270106T181500Z
+SUMMARY:Bootcamp
+LOCATION:JD Gyms Bolton – Studio
+DESCRIPTION:Bootcamp (45 min)\nInstructor: Vicky\nRoom: Studio\nNo booking 
+ needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton BL
+ 2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66ff89e01b962ad38304@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T181500Z
+DTEND:20270106T184500Z
+SUMMARY:Spin
+LOCATION:JD Gyms Bolton – Spin Studio
+DESCRIPTION:Spin (30 min)\nInstructor: Vicky\nRoom: Spin Studio\nNo booking
+  needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton B
+ L2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
+URL:https://www.jdgyms.co.uk/gym/bolton/
+CATEGORIES:Gym class
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d17661afcd5889d3a12f@jd-bolton-classes
+DTSTAMP:20261231T065722Z
+LAST-MODIFIED:20261231T065722Z
+DTSTART:20270106T184500Z
+DTEND:20270106T191500Z
+SUMMARY:Spin
+LOCATION:JD Gyms Bolton – Spin Studio
+DESCRIPTION:Spin (30 min)\nInstructor: Vicky\nRoom: Spin Studio\nNo booking
+  needed - just turn up.\nUnit 1\, Morston Point\, Manchester Rd\, Bolton B
+ L2 1HA\nhttps://www.jdgyms.co.uk/gym/bolton/
 URL:https://www.jdgyms.co.uk/gym/bolton/
 CATEGORIES:Gym class
 TRANSP:TRANSPARENT
